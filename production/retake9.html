@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>你眼中的世界 · 昔涟篇《覆写》 · 制作源码 · 需本地素材</title>
+<style>body{background:#100910;color:#fcd6e2;font:14px system-ui;margin:0;display:grid;place-items:center;height:100vh}canvas{width:min(100vw,155vh);height:auto}audio{width:min(95vw,960px)} footer{display:grid;gap:16px;text-align:center}</style>
+<canvas id="pv" width="1920" height="1080"></canvas>
+<footer><audio controls src="./sound.wav" preload="none"></audio><span>仅供本地复现。需先配置素材与数据，详见 README.md。含闪烁效果。<br>空格播放，左右方向键逐帧。</span></footer>
+<script type="importmap">{"imports":{"./trialDice/count.js":"./trialDice/flow-count.js","./trialVision/iris.js":"./trialVision/orb.js","./src/scenes/count.js":"./trialDice/flow-count.js","./src/scenes/finale.js":"./trialDice/tail.js","./src/scenes/fracture.js":"./trialShards/page.js","./src/scenes/coda.js":"./trialEnd/coda.js","./src/scenes/wardrobe.js":"./trialRole/wardrobe.js","./trialTitans/fault.js":"./trialTitans/tears.js","./trialInfinity/particles.js":"./trialInfinity/silk.js","./src/scenes/start.js":"./liveFour/opening.js","./src/scenes/objects.js":"./liveFour/objects.js","./src/scenes/chorus.js":"./trialShards/river.js","./src/scenes/geometry.js":"./trialUnite/unite.js","./trialTitans/geometry.js":"./liveFour/temple.js","./src/scenes/coda.js?base":"./liveFour/coda.retake.js","./src/scenes/fracture.js?base":"./liveFour/reach.js","./trialExecute/portrait.js":"./liveFour/execute.js","./trialEnd/lastLook.js":"./liveFour/ending.js","./trialEnd/sentence.js":"./liveFour/sentence.js","./trialShards/trap.js":"./liveFour/vortex.js","./src/scenes/pressure.js":"./liveFour/pressure.js","./trialDirect/dominion.js":"./liveFour/dominion.js","./trialRain/start.js?plate":"./trialRain/start.retake.js","./trialTitans/sine-geometry.js":"./trialTitans/sine-geometry.retake.js","./trialProof/halves.js":"./trialProof/halves.retake.js","./src/scenes/loop.js":"./src/scenes/loop.retake.js","./trialDirect/descent.js":"./trialDirect/descent.retake.js"}}</script>
+<script src="src/scenes/land.js"></script><script src="trialShards/vault.js"></script>
+<script>window.rollFlavor="ABC"</script>
+<script type="module">
+import './liveFour/plates.js';
+import './src/main.js';
+const renderReady=window.ready;
+window.titanPhotos={};
+window.ready=Promise.all([renderReady,...Object.entries({closed:'trial03/06.jpg',opened:'trial03/05.jpg'}).map(async ([name,path])=>{
+ const im=window.titanPhotos[name]=new Image();im.src=path;await im.decode();
+})]);
+window.currentMode='book';window.currentPhotos={};
+window.ready=Promise.all([window.ready,...Object.entries({"crowd":"trialCurrent/02.jpg","alone":"trialCurrent/03.jpg"}).map(async ([k,p])=>{const im=window.currentPhotos[k]=new Image();im.src=p;await im.decode()})]);
+window.visionFront=new Image();
+window.visionFront.src='trialVision/frontal.png';
+window.frontOriginal=new Image();
+window.frontOriginal.src='trialVision/09.jpg';
+window.ready=Promise.all([window.ready,window.visionFront.decode(),window.frontOriginal.decode()]);
+window.rewindPhotos=Array.from({length:6},(_,i)=>{const im=new Image();im.src='trialRewind/0'+i+'.jpg';return im});
+window.ready=Promise.all([window.ready,...window.rewindPhotos.map(im=>im.decode())]);
+window.unitePhoto=new Image();window.unitePhoto.src='trialUnite/redraw.png';window.ready=Promise.all([window.ready,window.unitePhoto.decode()]);
+window.executionFrames={};
+window.ready=Promise.all([window.ready,...Object.entries({young:'trialExecute/young.jpg',split:'trialExecute/split.png'}).map(async ([key,path])=>{const im=window.executionFrames[key]=new Image();im.src=path;await im.decode()})]);
+window.worldPlates=['am','pm'].map(name=>{const im=new Image();im.src='trialDay/'+name+'.jpg';return im});
+window.ready=Promise.all([window.ready,...window.worldPlates.map(im=>im.decode())]);
+window.finale={};
+window.ready=Promise.all([window.ready,...['cyrene','you','together','flames','tears','smile'].map(async key=>{
+ const image=window.finale[key]=new Image();image.src='trialEnd/'+key+'.jpg';await image.decode();
+})]);
+window.ready=Promise.all([window.ready,import('./trialEnd/silver.js')]).then(([,mod])=>{mod.silver()});
+window.tomb={mechanism:new Image()};
+window.tomb.mechanism.src='trialDirect/mechanism.jpg';
+window.ready=Promise.all([window.ready,window.tomb.mechanism.decode()]);
+
+window.lanternPicture=new Image();
+window.lanternPicture.src='trial03/17.jpg';
+window.ready=Promise.all([window.ready,window.lanternPicture.decode()]);
+</script></html>

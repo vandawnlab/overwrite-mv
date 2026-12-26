@@ -1,0 +1,323 @@
+{
+  "static": {
+    "assets/1.jpg": {
+      "width": 421,
+      "height": 237,
+      "alpha": false
+    },
+    "assets/2.jpg": {
+      "width": 266,
+      "height": 375,
+      "alpha": false
+    },
+    "assets/3.jpg": {
+      "width": 421,
+      "height": 237,
+      "alpha": false
+    },
+    "assets/4.jpg": {
+      "width": 384,
+      "height": 216,
+      "alpha": false
+    },
+    "assets/5.jpg": {
+      "width": 637,
+      "height": 481,
+      "alpha": false
+    },
+    "assets/6.jpg": {
+      "width": 300,
+      "height": 168,
+      "alpha": false
+    },
+    "assets/7.jpg": {
+      "width": 263,
+      "height": 380,
+      "alpha": false
+    },
+    "assets/8.jpg": {
+      "width": 421,
+      "height": 237,
+      "alpha": false
+    },
+    "assets/back.png": {
+      "width": 1254,
+      "height": 1254,
+      "alpha": true
+    },
+    "assets/bloom.png": {
+      "width": 1254,
+      "height": 1254,
+      "alpha": true
+    },
+    "assets/cyrene-star.jpg": {
+      "width": 2275,
+      "height": 1280,
+      "alpha": false
+    },
+    "assets/hand.png": {
+      "width": 1672,
+      "height": 941,
+      "alpha": true
+    },
+    "assets/horizon.png": {
+      "width": 1672,
+      "height": 941,
+      "alpha": false
+    },
+    "assets/ink.png": {
+      "width": 1672,
+      "height": 941,
+      "alpha": true
+    },
+    "assets/iris.png": {
+      "width": 1672,
+      "height": 941,
+      "alpha": false
+    },
+    "assets/iron.jpg": {
+      "width": 597,
+      "height": 335,
+      "alpha": false
+    },
+    "assets/mem.png": {
+      "width": 1071,
+      "height": 1468,
+      "alpha": true
+    },
+    "assets/rural.png": {
+      "width": 1254,
+      "height": 1254,
+      "alpha": true
+    },
+    "assets/sleep.png": {
+      "width": 1536,
+      "height": 1024,
+      "alpha": true
+    },
+    "assets/veil.png": {
+      "width": 1586,
+      "height": 992,
+      "alpha": true
+    },
+    "assets/wink.png": {
+      "width": 1672,
+      "height": 941,
+      "alpha": true
+    },
+    "trial03/05.jpg": {
+      "width": 2276,
+      "height": 1280,
+      "alpha": false
+    },
+    "trial03/06.jpg": {
+      "width": 2276,
+      "height": 1280,
+      "alpha": false
+    },
+    "trial03/17.jpg": {
+      "width": 2275,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialCurrent/02.jpg": {
+      "width": 2275,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialCurrent/03.jpg": {
+      "width": 2275,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialDay/am.jpg": {
+      "width": 900,
+      "height": 1378,
+      "alpha": false
+    },
+    "trialDay/pm.jpg": {
+      "width": 900,
+      "height": 1312,
+      "alpha": false
+    },
+    "trialDirect/mechanism.jpg": {
+      "width": 2275,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialEnd/cyrene.jpg": {
+      "width": 447,
+      "height": 447,
+      "alpha": false
+    },
+    "trialEnd/flames.jpg": {
+      "width": 2275,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialEnd/smile.jpg": {
+      "width": 2276,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialEnd/tears.jpg": {
+      "width": 2276,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialEnd/together.jpg": {
+      "width": 850,
+      "height": 361,
+      "alpha": false
+    },
+    "trialEnd/you.jpg": {
+      "width": 447,
+      "height": 447,
+      "alpha": false
+    },
+    "trialExecute/split.png": {
+      "width": 2048,
+      "height": 1240,
+      "alpha": false
+    },
+    "trialExecute/young.jpg": {
+      "width": 1440,
+      "height": 954,
+      "alpha": false
+    },
+    "trialRewind/00.jpg": {
+      "width": 2048,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialRewind/01.jpg": {
+      "width": 2048,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialRewind/02.jpg": {
+      "width": 2048,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialRewind/03.jpg": {
+      "width": 2048,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialRewind/04.jpg": {
+      "width": 2048,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialRewind/05.jpg": {
+      "width": 2048,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialUnite/redraw.png": {
+      "width": 1672,
+      "height": 941,
+      "alpha": false
+    },
+    "trialVision/09.jpg": {
+      "width": 2276,
+      "height": 1280,
+      "alpha": false
+    },
+    "trialVision/frontal.png": {
+      "width": 1254,
+      "height": 1254,
+      "alpha": false
+    }
+  },
+  "plates": {
+    "liveFour/plates/back": {
+      "first": 11290,
+      "last": 11377,
+      "width": 1254,
+      "height": 1254,
+      "alpha": true
+    },
+    "liveFour/plates/memAttached": {
+      "first": 4877,
+      "last": 5050,
+      "width": 1071,
+      "height": 1468,
+      "alpha": true
+    },
+    "liveFour/plates/open": {
+      "first": 2176,
+      "last": 2239,
+      "width": 2276,
+      "height": 1280,
+      "alpha": true
+    },
+    "liveFour/plates/shut": {
+      "first": 2002,
+      "last": 2181,
+      "width": 2276,
+      "height": 1280,
+      "alpha": true
+    },
+    "liveFour/plates/veil": {
+      "first": 6425,
+      "last": 6667,
+      "width": 1586,
+      "height": 992,
+      "alpha": true
+    },
+    "liveFour/plates/star": {
+      "first": 1588,
+      "last": 1794,
+      "width": 2275,
+      "height": 1280,
+      "alpha": true
+    },
+    "liveFour/plates/young": {
+      "first": 3981,
+      "last": 4142,
+      "width": 1440,
+      "height": 954,
+      "alpha": true
+    },
+    "liveFour/plates/flames": {
+      "first": 12086,
+      "last": 12155,
+      "width": 2275,
+      "height": 1280,
+      "alpha": true
+    },
+    "liveFour/plates/tears": {
+      "first": 12156,
+      "last": 12210,
+      "width": 2276,
+      "height": 1280,
+      "alpha": true
+    },
+    "liveFour/plates/smile": {
+      "first": 12211,
+      "last": 12280,
+      "width": 2276,
+      "height": 1280,
+      "alpha": true
+    }
+  },
+  "fonts": [
+    "fonts/inter-latin-400-normal.woff2",
+    "fonts/inter-latin-500-normal.woff2",
+    "fonts/inter-latin-600-normal.woff2",
+    "fonts/inter-latin-700-normal.woff2",
+    "fonts/inter-latin-800-normal.woff2",
+    "fonts/jetbrains-mono-latin-300-normal.woff2",
+    "fonts/jetbrains-mono-latin-400-normal.woff2",
+    "fonts/jetbrains-mono-latin-700-normal.woff2",
+    "fonts/jetbrains-mono-latin-800-normal.woff2",
+    "fonts/source-serif-4-latin-400-italic.woff2",
+    "fonts/source-serif-4-latin-400-normal.woff2",
+    "fonts/source-serif-4-latin-600-italic.woff2",
+    "fonts/source-serif-4-latin-600-normal.woff2",
+    "fonts/source-serif-4-latin-700-normal.woff2",
+    "fonts/source-serif-4-latin-900-normal.woff2"
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>覆写 · 动效拆解 / Overwrite</title>
+<link rel="stylesheet" href="./lab/style.css">
+</head>
+<body>
+<header><strong><span class="mark">✦</span> DAWN <em>/</em> MOTION STUDIES</strong><a href="README.md">阅读制作手册 ↗</a></header>
+<main>
+<div class="title"><h1>覆写 <i>Overwrite</i></h1><span>程序动画拆解 &nbsp; / &nbsp; 60 FPS</span></div>
+<div class="spread">
+<section class="player" aria-label="动效预览">
+<div class="glass"><canvas width="1280" height="720" id="pv" aria-label="无声动画"></canvas></div>
+<div class="transport">
+<button id="play" aria-label="播放或暂停">播放</button>
+<button id="prev" title="前一帧" aria-label="前一帧">‹</button>
+<input type="range" min="0" max="299" step="1" value="0" id="seek" aria-label="逐帧查看">
+<button id="next" title="后一帧" aria-label="后一帧">›</button>
+<output id="time"></output>
+</div>
+</section>
+<aside>
+<div id="tracklist" aria-label="选择镜头"></div>
+<div class="note"><strong id="topic"></strong><p id="body"></p><a href="lab/shots.js" id="src">查看源码 ↗</a></div>
+</aside>
+</div>
+<footer><span id="status" role="status">本地演示 · 无声</span><span>空格 播放与暂停　← → 逐帧</span>
+<button id="save">保存当前帧 PNG ↓</button></footer>
+<p class="hint">第三段含短促亮光。可暂停后拖动时间轴查看。演示使用程序生成的星形替身，无需导入原画或音乐。</p>
+</main>
+<script src="./production/credit.js"></script><script src="./lab/shots.js"></script><script src="./lab/player.js"></script>
+</body></html>

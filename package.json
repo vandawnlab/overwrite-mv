@@ -1,0 +1,17 @@
+{
+  "name": "overwrite-mv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline motion studies and selected production sources for Overwrite",
+  "license": "MIT",
+  "author": "Dawn",
+  "repository": "github:vandawnlab/overwrite-mv",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "build": "node tools/build-lab.cjs",
+    "render": "node tools/render.cjs",
+    "test": "node tools/render.cjs --check",
+    "audit:public": "node tools/audit.cjs"
+  },
+  "devDependencies": {"playwright-core":"1.63.0"}
+}
